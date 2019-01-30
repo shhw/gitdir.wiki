@@ -1,1 +1,1 @@
-Welcome to the gitdir wiki!![](http://mini.eastday.com/mobile/171122102646179.html)
+Welcome to the gitdir wiki!![ng](https://github.com/shhw/gitdir/tree/master/machinelearning/Ngex1)
